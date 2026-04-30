@@ -1,0 +1,48 @@
+- generic [ref=e2]:
+  - navigation [ref=e5]:
+    - link "ProtoCommerce" [ref=e6] [cursor=pointer]:
+      - /url: "#"
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /angularpractice
+      - listitem [ref=e10]:
+        - link "Shop" [ref=e11] [cursor=pointer]:
+          - /url: /angularpractice/shop
+  - generic [ref=e12]:
+    - navigation [ref=e13]:
+      - generic [ref=e14]:
+        - link "ProtoCommerce Home" [ref=e15] [cursor=pointer]:
+          - /url: "#"
+        - button "Toggle navigation" [expanded] [ref=e16] [cursor=pointer]
+        - generic:
+          - list:
+            - listitem
+    - table [ref=e101]:
+      - rowgroup [ref=e102]:
+        - row "Product Quantity Price Total" [ref=e103]:
+          - columnheader "Product" [ref=e104]
+          - columnheader "Quantity" [ref=e105]
+          - columnheader "Price" [ref=e106]
+          - columnheader "Total" [ref=e107]
+          - columnheader [ref=e108]
+      - rowgroup [ref=e109]:
+        - row "Total ₹. 0" [ref=e110]:
+          - cell [ref=e111]
+          - cell [ref=e112]
+          - cell [ref=e113]
+          - cell "Total" [ref=e114]:
+            - heading "Total" [level=3] [ref=e115]
+          - cell "₹. 0" [ref=e116]:
+            - heading "₹. 0" [level=3] [ref=e117]:
+              - strong [ref=e118]: ₹. 0
+        - row "Continue Shopping Checkout" [ref=e119]:
+          - cell [ref=e120]
+          - cell [ref=e121]
+          - cell [ref=e122]
+          - cell "Continue Shopping" [ref=e123]:
+            - button "Continue Shopping" [ref=e124] [cursor=pointer]: Continue Shopping
+          - cell "Checkout" [ref=e125]:
+            - button "Checkout" [ref=e126] [cursor=pointer]: Checkout
+    - contentinfo [ref=e86]:
+      - paragraph [ref=e88]: Copyright © ProtoCommerce 2018

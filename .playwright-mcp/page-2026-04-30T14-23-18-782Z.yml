@@ -1,0 +1,344 @@
+- generic [ref=e2]:
+  - region
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e9]:
+        - button "Toggle navigation" [ref=e11] [cursor=pointer]
+        - link "Homepage" [ref=e17] [cursor=pointer]:
+          - /url: /
+          - img [ref=e18]
+        - generic [ref=e20]:
+          - link "Sign in" [ref=e21] [cursor=pointer]:
+            - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fnandagopal084%2FAIAGENTMCP
+          - button "Appearance settings" [ref=e24] [cursor=pointer]:
+            - img
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - generic [ref=e32]:
+        - img [ref=e33]
+        - link "nandagopal084" [ref=e36] [cursor=pointer]:
+          - /url: /nandagopal084
+        - generic [ref=e37]: /
+        - strong [ref=e38]:
+          - link "AIAGENTMCP" [ref=e39] [cursor=pointer]:
+            - /url: /nandagopal084/AIAGENTMCP
+        - generic [ref=e40]: Public
+      - navigation "Repository" [ref=e41]:
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - link "Code" [ref=e44] [cursor=pointer]:
+              - /url: /nandagopal084/AIAGENTMCP
+              - img [ref=e45]
+              - generic [ref=e47]: Code
+          - listitem [ref=e48]:
+            - link "Issues" [ref=e49] [cursor=pointer]:
+              - /url: /nandagopal084/AIAGENTMCP/issues
+              - img [ref=e50]
+              - generic [ref=e53]: Issues
+          - listitem [ref=e54]:
+            - link "Pull requests" [ref=e55] [cursor=pointer]:
+              - /url: /nandagopal084/AIAGENTMCP/pulls
+              - img [ref=e56]
+              - generic [ref=e58]: Pull requests
+          - listitem [ref=e59]:
+            - link "Actions" [ref=e60] [cursor=pointer]:
+              - /url: /nandagopal084/AIAGENTMCP/actions
+              - img [ref=e61]
+              - generic [ref=e63]: Actions
+          - listitem [ref=e64]:
+            - link "Projects" [ref=e65] [cursor=pointer]:
+              - /url: /nandagopal084/AIAGENTMCP/projects
+              - img [ref=e66]
+              - generic [ref=e68]: Projects
+          - listitem [ref=e69]
+          - listitem [ref=e70]
+        - button "Additional navigation options" [ref=e74] [cursor=pointer]:
+          - img
+    - generic [ref=e87]:
+      - heading "nandagopal084/AIAGENTMCP" [level=1] [ref=e89]
+      - generic [ref=e90]:
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e95]:
+              - button "master branch" [ref=e97] [cursor=pointer]:
+                - generic [ref=e98]:
+                  - generic [ref=e100]:
+                    - img [ref=e102]
+                    - generic [ref=e105]: master
+                  - generic:
+                    - img
+              - generic [ref=e106]:
+                - link "Go to Branches page" [ref=e107] [cursor=pointer]:
+                  - /url: /nandagopal084/AIAGENTMCP/branches
+                  - img [ref=e108]
+                - link "Go to Tags page" [ref=e110] [cursor=pointer]:
+                  - /url: /nandagopal084/AIAGENTMCP/tags
+                  - img [ref=e111]
+            - generic [ref=e113]:
+              - button "Go to file" [ref=e116] [cursor=pointer]:
+                - generic [ref=e118]: Go to file
+              - button "Code" [ref=e119] [cursor=pointer]:
+                - generic [ref=e120]:
+                  - generic:
+                    - img
+                  - generic [ref=e121]: Code
+                  - generic:
+                    - img
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - heading "Folders and files" [level=2] [ref=e124]
+              - table "Folders and files" [ref=e125]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message":
+                      - generic "Last commit message"
+                    - columnheader "Last commit date":
+                      - generic "Last commit date"
+                - rowgroup [ref=e126]:
+                  - row "Latest commit History View commit history for this file." [ref=e127]:
+                    - cell "Latest commit History View commit history for this file." [ref=e128]:
+                      - generic [ref=e129]:
+                        - heading "Latest commit" [level=2] [ref=e130]
+                        - generic [ref=e133]:
+                          - heading "History" [level=2] [ref=e134]
+                          - link "View commit history for this file." [ref=e136] [cursor=pointer]:
+                            - /url: /nandagopal084/AIAGENTMCP/commits/master/
+                            - generic [ref=e137]:
+                              - generic:
+                                - img
+                  - row ".vscode, (Directory)" [ref=e138]:
+                    - cell ".vscode, (Directory)" [ref=e139]:
+                      - generic [ref=e140]:
+                        - img [ref=e141]
+                        - link ".vscode, (Directory)" [ref=e146] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/tree/master/.vscode
+                          - text: .vscode
+                    - cell [ref=e147]
+                    - cell [ref=e149]
+                  - row "pages, (Directory)" [ref=e152]:
+                    - cell "pages, (Directory)" [ref=e153]:
+                      - generic [ref=e154]:
+                        - img [ref=e155]
+                        - link "pages, (Directory)" [ref=e160] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/tree/master/pages
+                          - text: pages
+                    - cell [ref=e161]
+                    - cell [ref=e163]
+                  - row "tests, (Directory)" [ref=e166]:
+                    - cell "tests, (Directory)" [ref=e167]:
+                      - generic [ref=e168]:
+                        - img [ref=e169]
+                        - link "tests, (Directory)" [ref=e174] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/tree/master/tests
+                          - text: tests
+                    - cell [ref=e175]
+                    - cell [ref=e177]
+                  - row ".gitignore, (File)" [ref=e180]:
+                    - cell ".gitignore, (File)" [ref=e181]:
+                      - generic [ref=e182]:
+                        - img [ref=e183]
+                        - link ".gitignore, (File)" [ref=e188] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/.gitignore
+                          - text: .gitignore
+                    - cell [ref=e189]
+                    - cell [ref=e191]
+                  - row "README.md, (File)" [ref=e194]:
+                    - cell "README.md, (File)" [ref=e195]:
+                      - generic [ref=e196]:
+                        - img [ref=e197]
+                        - link "README.md, (File)" [ref=e202] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/README.md
+                          - text: README.md
+                    - cell [ref=e203]
+                    - cell [ref=e205]
+                  - row "package-lock.json, (File)" [ref=e208]:
+                    - cell "package-lock.json, (File)" [ref=e209]:
+                      - generic [ref=e210]:
+                        - img [ref=e211]
+                        - link "package-lock.json, (File)" [ref=e216] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/package-lock.json
+                          - text: package-lock.json
+                    - cell [ref=e217]
+                    - cell [ref=e219]
+                  - row "package.json, (File)" [ref=e222]:
+                    - cell "package.json, (File)" [ref=e223]:
+                      - generic [ref=e224]:
+                        - img [ref=e225]
+                        - link "package.json, (File)" [ref=e230] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/package.json
+                          - text: package.json
+                    - cell [ref=e231]
+                    - cell [ref=e233]
+                  - row "playwright.config.ts, (File)" [ref=e236]:
+                    - cell "playwright.config.ts, (File)" [ref=e237]:
+                      - generic [ref=e238]:
+                        - img [ref=e239]
+                        - link "playwright.config.ts, (File)" [ref=e244] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/playwright.config.ts
+                          - text: playwright.config.ts
+                    - cell [ref=e245]
+                    - cell [ref=e247]
+                  - row "tsconfig.json, (File)" [ref=e250]:
+                    - cell "tsconfig.json, (File)" [ref=e251]:
+                      - generic [ref=e252]:
+                        - img [ref=e253]
+                        - link "tsconfig.json, (File)" [ref=e258] [cursor=pointer]:
+                          - /url: /nandagopal084/AIAGENTMCP/blob/master/tsconfig.json
+                          - text: tsconfig.json
+                    - cell [ref=e259]
+                    - cell [ref=e261]
+            - generic [ref=e265]:
+              - generic [ref=e266]:
+                - heading "Repository files navigation" [level=2] [ref=e267]
+                - navigation "Repository files" [ref=e268]:
+                  - list [ref=e269]:
+                    - listitem [ref=e270]:
+                      - link "README" [ref=e271] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e273]
+                        - generic [ref=e275]: README
+                - button "Outline" [ref=e276] [cursor=pointer]:
+                  - img [ref=e277]
+              - article [ref=e280]:
+                - generic [ref=e281]:
+                  - heading "Playwright Testing Project" [level=1] [ref=e282]
+                  - 'link "Permalink: Playwright Testing Project" [ref=e283] [cursor=pointer]':
+                    - /url: "#playwright-testing-project"
+                    - img [ref=e284]
+                - paragraph [ref=e286]: A complete Playwright testing setup with TypeScript, page object model pattern, and example tests.
+                - generic [ref=e287]:
+                  - heading "Installation" [level=2] [ref=e288]
+                  - 'link "Permalink: Installation" [ref=e289] [cursor=pointer]':
+                    - /url: "#installation"
+                    - img [ref=e290]
+                - generic [ref=e292]:
+                  - generic [ref=e293]: npm install
+                  - button "Copy" [ref=e295] [cursor=pointer]:
+                    - img [ref=e296]
+                - generic [ref=e299]:
+                  - heading "Running Tests" [level=2] [ref=e300]
+                  - 'link "Permalink: Running Tests" [ref=e301] [cursor=pointer]':
+                    - /url: "#running-tests"
+                    - img [ref=e302]
+                - generic [ref=e304]:
+                  - generic [ref=e305]:
+                    - generic [ref=e306]: "# Run all tests"
+                    - text: npm test
+                    - generic [ref=e307]: "# Run tests in UI mode"
+                    - text: npm run test:ui
+                    - generic [ref=e308]: "# Run tests in headed mode (browser visible)"
+                    - text: npm run test:headed
+                    - generic [ref=e309]: "# Debug tests"
+                    - text: npm run test:debug
+                  - button "Copy" [ref=e311] [cursor=pointer]:
+                    - img [ref=e312]
+                - generic [ref=e315]:
+                  - heading "Project Structure" [level=2] [ref=e316]
+                  - 'link "Permalink: Project Structure" [ref=e317] [cursor=pointer]':
+                    - /url: "#project-structure"
+                    - img [ref=e318]
+                - list [ref=e320]:
+                  - listitem [ref=e321]:
+                    - code [ref=e322]: tests/
+                    - text: "- Test files"
+                  - listitem [ref=e323]:
+                    - code [ref=e324]: pages/
+                    - text: "- Page Object Model classes"
+                  - listitem [ref=e325]:
+                    - code [ref=e326]: playwright.config.ts
+                    - text: "- Playwright configuration"
+                  - listitem [ref=e327]:
+                    - code [ref=e328]: tsconfig.json
+                    - text: "- TypeScript configuration"
+                  - listitem [ref=e329]:
+                    - code [ref=e330]: package.json
+                    - text: "- Project dependencies"
+                - generic [ref=e331]:
+                  - heading "Configuration" [level=2] [ref=e332]
+                  - 'link "Permalink: Configuration" [ref=e333] [cursor=pointer]':
+                    - /url: "#configuration"
+                    - img [ref=e334]
+                - paragraph [ref=e336]:
+                  - text: Edit
+                  - code [ref=e337]: playwright.config.ts
+                  - text: "to:"
+                - list [ref=e338]:
+                  - listitem [ref=e339]: Change base URL
+                  - listitem [ref=e340]: Configure browsers (chromium, firefox, webkit)
+                  - listitem [ref=e341]: Set up reporters
+                  - listitem [ref=e342]: Configure retries and timeouts
+        - generic [ref=e346]:
+          - generic [ref=e350]:
+            - heading "Releases" [level=2] [ref=e351]:
+              - link "Releases" [ref=e352] [cursor=pointer]:
+                - /url: /nandagopal084/AIAGENTMCP/releases
+            - generic [ref=e353]: No releases published
+          - generic [ref=e355]:
+            - heading "Packages" [level=2] [ref=e356]:
+              - link "Packages" [ref=e357] [cursor=pointer]:
+                - /url: /users/nandagopal084/packages?repo_name=AIAGENTMCP
+            - generic [ref=e358]: No packages published
+          - generic [ref=e360]:
+            - heading "Contributors 1" [level=2] [ref=e361]:
+              - link "Contributors 1" [ref=e362] [cursor=pointer]:
+                - /url: /nandagopal084/AIAGENTMCP/graphs/contributors
+                - text: Contributors
+                - generic "1" [ref=e363]
+            - list [ref=e364]:
+              - listitem [ref=e365]:
+                - link "@nandagopal084" [ref=e366] [cursor=pointer]:
+                  - /url: https://github.com/nandagopal084
+                  - img "@nandagopal084" [ref=e367]
+                - link "nandagopal084 Nandagopal Prakash" [ref=e369] [cursor=pointer]:
+                  - /url: https://github.com/nandagopal084
+                  - strong [ref=e370]: nandagopal084
+                  - text: Nandagopal Prakash
+          - generic [ref=e372]:
+            - heading "Languages" [level=2] [ref=e373]
+            - list [ref=e377]:
+              - listitem [ref=e378]:
+                - link "TypeScript 100.0%" [ref=e379] [cursor=pointer]:
+                  - /url: /nandagopal084/AIAGENTMCP/search?l=typescript
+                  - img [ref=e380]
+                  - generic [ref=e382]: TypeScript
+                  - generic [ref=e383]: 100.0%
+  - contentinfo [ref=e385]:
+    - heading "Footer" [level=2] [ref=e386]
+    - generic [ref=e387]:
+      - generic [ref=e388]:
+        - link "GitHub Homepage" [ref=e389] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e390]
+        - generic [ref=e392]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e393]:
+        - heading "Footer navigation" [level=3] [ref=e394]
+        - list "Footer navigation" [ref=e395]:
+          - listitem [ref=e396]:
+            - link "Terms" [ref=e397] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e398]:
+            - link "Privacy" [ref=e399] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e400]:
+            - link "Security" [ref=e401] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e402]:
+            - link "Status" [ref=e403] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e404]:
+            - link "Community" [ref=e405] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e406]:
+            - link "Docs" [ref=e407] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e408]:
+            - link "Contact" [ref=e409] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e410]:
+            - button "Manage cookies" [ref=e412] [cursor=pointer]
+          - listitem [ref=e413]:
+            - button "Do not share my personal information" [ref=e415] [cursor=pointer]

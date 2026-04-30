@@ -1,0 +1,72 @@
+- generic [ref=e2]:
+  - navigation [ref=e5]:
+    - link "ProtoCommerce" [ref=e6] [cursor=pointer]:
+      - /url: "#"
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /angularpractice
+      - listitem [ref=e10]:
+        - link "Shop" [ref=e11] [cursor=pointer]:
+          - /url: /angularpractice/shop
+  - generic [ref=e12]:
+    - navigation [ref=e13]:
+      - generic [ref=e14]:
+        - link "ProtoCommerce Home" [ref=e15] [cursor=pointer]:
+          - /url: "#"
+        - button "Toggle navigation" [expanded] [ref=e16] [cursor=pointer]
+        - generic:
+          - list:
+            - listitem
+    - table [ref=e200]:
+      - rowgroup [ref=e201]:
+        - row "Product Quantity Price Total" [ref=e202]:
+          - columnheader "Product" [ref=e203]
+          - columnheader "Quantity" [ref=e204]
+          - columnheader "Price" [ref=e205]
+          - columnheader "Total" [ref=e206]
+          - columnheader [ref=e207]
+      - rowgroup [ref=e208]:
+        - 'row "iphone X by Sim cart Status: In Stock ₹. 100000 ₹. 100000 Remove" [ref=e209]':
+          - 'cell "iphone X by Sim cart Status: In Stock" [ref=e210]':
+            - generic [ref=e211]:
+              - link [ref=e212] [cursor=pointer]:
+                - /url: "#"
+                - img [ref=e213]
+              - generic [ref=e214]:
+                - heading "iphone X" [level=4] [ref=e215]:
+                  - link "iphone X" [ref=e216] [cursor=pointer]:
+                    - /url: "#"
+                - heading "by Sim cart" [level=5] [ref=e217]:
+                  - text: by
+                  - link "Sim cart" [ref=e218] [cursor=pointer]:
+                    - /url: "#"
+                - text: "Status:"
+                - strong [ref=e220]: In Stock
+          - cell [ref=e221]:
+            - spinbutton [ref=e222]: "1"
+          - cell "₹. 100000" [ref=e223]:
+            - strong [ref=e224]: ₹. 100000
+          - cell "₹. 100000" [ref=e225]:
+            - strong [ref=e226]: ₹. 100000
+          - cell "Remove" [ref=e227]:
+            - button "Remove" [ref=e228] [cursor=pointer]: Remove
+        - row "Total ₹. 100000" [ref=e229]:
+          - cell [ref=e230]
+          - cell [ref=e231]
+          - cell [ref=e232]
+          - cell "Total" [ref=e233]:
+            - heading "Total" [level=3] [ref=e234]
+          - cell "₹. 100000" [ref=e235]:
+            - heading "₹. 100000" [level=3] [ref=e236]:
+              - strong [ref=e237]: ₹. 100000
+        - row "Continue Shopping Checkout" [ref=e238]:
+          - cell [ref=e239]
+          - cell [ref=e240]
+          - cell [ref=e241]
+          - cell "Continue Shopping" [ref=e242]:
+            - button "Continue Shopping" [ref=e243] [cursor=pointer]: Continue Shopping
+          - cell "Checkout" [ref=e244]:
+            - button "Checkout" [ref=e245] [cursor=pointer]: Checkout
+    - contentinfo [ref=e86]:
+      - paragraph [ref=e88]: Copyright © ProtoCommerce 2018

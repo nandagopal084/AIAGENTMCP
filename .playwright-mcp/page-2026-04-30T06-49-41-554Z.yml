@@ -1,0 +1,103 @@
+- generic [ref=e2]:
+  - navigation [ref=e5]:
+    - link "ProtoCommerce" [ref=e6] [cursor=pointer]:
+      - /url: "#"
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Home" [ref=e9] [cursor=pointer]:
+          - /url: /angularpractice
+      - listitem [ref=e10]:
+        - link "Shop" [ref=e11] [cursor=pointer]:
+          - /url: /angularpractice/shop
+  - generic [ref=e12]:
+    - navigation [ref=e13]:
+      - generic [ref=e14]:
+        - link "ProtoCommerce Home" [ref=e15] [cursor=pointer]:
+          - /url: "#"
+        - button "Toggle navigation" [expanded] [ref=e16] [cursor=pointer]
+        - list [ref=e94]:
+          - listitem [ref=e95]:
+            - generic [ref=e127] [cursor=pointer]:
+              - text: Checkout ( 1 )
+              - generic [ref=e128]: (current)
+    - generic [ref=e130]:
+      - generic [ref=e131]:
+        - heading "Shop Name" [level=1] [ref=e132]
+        - generic [ref=e133]:
+          - link "Category 1" [ref=e134] [cursor=pointer]:
+            - /url: "#"
+          - link "Category 2" [ref=e135] [cursor=pointer]:
+            - /url: "#"
+          - link "Category 3" [ref=e136] [cursor=pointer]:
+            - /url: "#"
+      - generic [ref=e137]:
+        - generic [ref=e138]:
+          - list [ref=e139]:
+            - listitem [ref=e140]
+            - listitem [ref=e141]
+            - listitem [ref=e142]
+          - listbox [ref=e143]:
+            - img "Third slide" [ref=e145]
+          - button "Previous" [ref=e146] [cursor=pointer]:
+            - generic [ref=e148]: Previous
+          - button "Next" [ref=e149] [cursor=pointer]:
+            - generic [ref=e151]: Next
+        - generic [ref=e152]:
+          - generic [ref=e154]:
+            - link [ref=e155] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e156]:
+              - heading "iphone X" [level=4] [ref=e157]:
+                - link "iphone X" [ref=e158] [cursor=pointer]:
+                  - /url: "#"
+              - heading "$24.99" [level=5] [ref=e159]
+              - paragraph [ref=e160]: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet numquam aspernatur! Lorem ipsum dolor sit amet.
+            - generic [ref=e161]:
+              - button "Add " [active] [ref=e162] [cursor=pointer]:
+                - text: Add
+                - generic [ref=e163]: 
+              - text: ★ ★ ★ ★ ☆
+          - generic [ref=e165]:
+            - link [ref=e166] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e167]:
+              - heading "Samsung Note 8" [level=4] [ref=e168]:
+                - link "Samsung Note 8" [ref=e169] [cursor=pointer]:
+                  - /url: "#"
+              - heading "$24.99" [level=5] [ref=e170]
+              - paragraph [ref=e171]: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet numquam aspernatur! Lorem ipsum dolor sit amet.
+            - generic [ref=e172]:
+              - button "Add " [ref=e173] [cursor=pointer]:
+                - text: Add
+                - generic [ref=e174]: 
+              - text: ★ ★ ★ ★ ☆
+          - generic [ref=e176]:
+            - link [ref=e177] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e178]:
+              - heading "Nokia Edge" [level=4] [ref=e179]:
+                - link "Nokia Edge" [ref=e180] [cursor=pointer]:
+                  - /url: "#"
+              - heading "$24.99" [level=5] [ref=e181]
+              - paragraph [ref=e182]: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet numquam aspernatur! Lorem ipsum dolor sit amet.
+            - generic [ref=e183]:
+              - button "Add " [ref=e184] [cursor=pointer]:
+                - text: Add
+                - generic [ref=e185]: 
+              - text: ★ ★ ★ ★ ☆
+          - generic [ref=e187]:
+            - link [ref=e188] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e189]:
+              - heading "Blackberry" [level=4] [ref=e190]:
+                - link "Blackberry" [ref=e191] [cursor=pointer]:
+                  - /url: "#"
+              - heading "$24.99" [level=5] [ref=e192]
+              - paragraph [ref=e193]: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet numquam aspernatur! Lorem ipsum dolor sit amet.
+            - generic [ref=e194]:
+              - button "Add " [ref=e195] [cursor=pointer]:
+                - text: Add
+                - generic [ref=e196]: 
+              - text: ★ ★ ★ ★ ☆
+    - contentinfo [ref=e86]:
+      - paragraph [ref=e88]: Copyright © ProtoCommerce 2018
